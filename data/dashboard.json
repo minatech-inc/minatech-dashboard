@@ -1,20 +1,88 @@
 {
-  "generated_at": "2026-12-13T18:23:50",
-  "data_date": "2026-12-13",
+  "generated_at": "2026-12-14T09:00:42",
+  "data_date": "2026-12-14",
   "realestate": {
-    "items": [],
-    "total_collected": 0
+    "items": [
+      {
+        "name": "",
+        "location": "大阪府大阪市平野区瓜破西2丁目",
+        "price": 450,
+        "yield_surface": 13.86,
+        "yield_real": 10.4,
+        "age": 59,
+        "station_min": 9,
+        "area": 48.55,
+        "structure": "木造",
+        "risk": "中低",
+        "area_eval": "主力(大阪)",
+        "reason": "主力エリア / 利回り13.86% / 駅9分 / 450万",
+        "priority": "A(今週)",
+        "score": 6,
+        "site": "楽待",
+        "url": "https://www.rakumachi.jp/syuuekibukken/kansai/osaka/dim1004/3829882/show.html"
+      },
+      {
+        "name": "",
+        "location": "福岡市東区マンション",
+        "price": 396,
+        "yield_surface": 10.0,
+        "yield_real": 7.5,
+        "age": 30,
+        "station_min": 6,
+        "area": 20.23,
+        "structure": "",
+        "risk": "中低",
+        "area_eval": "主力(福岡)",
+        "reason": "主力エリア / 利回り10.0% / 駅6分 / 396万",
+        "priority": "A(今週)",
+        "score": 6,
+        "site": "健美家",
+        "url": ""
+      },
+      {
+        "name": "",
+        "location": "福岡市南区 区分マンション",
+        "price": 493,
+        "yield_surface": 9.0,
+        "yield_real": 6.8,
+        "age": 31,
+        "station_min": 7,
+        "area": 17.85,
+        "structure": "",
+        "risk": "中低",
+        "area_eval": "主力(福岡)",
+        "reason": "主力エリア / 駅7分 / 493万",
+        "priority": "A(今週)",
+        "score": 5,
+        "site": "健美家",
+        "url": ""
+      },
+      {
+        "name": "",
+        "location": "三重県多気郡多気町西山572",
+        "price": 170,
+        "yield_surface": 30.35,
+        "yield_real": 22.8,
+        "age": 57,
+        "station_min": 32,
+        "area": 129.75,
+        "structure": "木造",
+        "risk": "中",
+        "area_eval": "条件付き(三重)",
+        "reason": "利回り30.35% / 170万",
+        "priority": "B(今月)",
+        "score": 3,
+        "site": "楽待",
+        "url": "https://www.rakumachi.jp/syuuekibukken/tokai/mie/dim1004/3829876/show.html"
+      }
+    ],
+    "total_collected": 4
   },
   "ses": {
     "items": [],
     "total_collected": 0
   },
   "trend": [
-    {
-      "date": "2026-11-30",
-      "realestate_count": 4,
-      "ses_count": 0
-    },
     {
       "date": "2026-12-01",
       "realestate_count": 8,
@@ -79,6 +147,11 @@
       "date": "2026-12-13",
       "realestate_count": 0,
       "ses_count": 0
+    },
+    {
+      "date": "2026-12-14",
+      "realestate_count": 4,
+      "ses_count": 0
     }
   ],
   "form_stats": {
@@ -90,10 +163,6 @@
         "prev_month": 0,
         "diff": 0,
         "last_30days": [
-          {
-            "date": "2026-11-14",
-            "count": 0
-          },
           {
             "date": "2026-11-15",
             "count": 0
@@ -208,6 +277,10 @@
           },
           {
             "date": "2026-12-13",
+            "count": 0
+          },
+          {
+            "date": "2026-12-14",
             "count": 0
           }
         ],
@@ -231,10 +304,6 @@
         "diff": 0,
         "last_30days": [
           {
-            "date": "2026-11-14",
-            "count": 0
-          },
-          {
             "date": "2026-11-15",
             "count": 0
           },
@@ -348,6 +417,10 @@
           },
           {
             "date": "2026-12-13",
+            "count": 0
+          },
+          {
+            "date": "2026-12-14",
             "count": 0
           }
         ],
@@ -391,6 +464,7 @@
         "prev_month": 1,
         "diff": -1,
         "last_30days": {
+          "2026-12-14": 0,
           "2026-12-13": 0,
           "2026-12-12": 0,
           "2026-12-11": 0,
@@ -419,8 +493,7 @@
           "2026-11-18": 0,
           "2026-11-17": 0,
           "2026-11-16": 0,
-          "2026-11-15": 0,
-          "2026-11-14": 0
+          "2026-11-15": 0
         },
         "by_route": {
           "sell.html": 2,
