@@ -1,93 +1,196 @@
 {
-  "generated_at": "2026-12-14T09:00:42",
-  "data_date": "2026-12-14",
+  "generated_at": "2026-12-15T09:00:54",
+  "data_date": "2026-12-15",
   "realestate": {
     "items": [
       {
         "name": "",
-        "location": "大阪府大阪市平野区瓜破西2丁目",
-        "price": 450,
-        "yield_surface": 13.86,
-        "yield_real": 10.4,
-        "age": 59,
-        "station_min": 9,
-        "area": 48.55,
-        "structure": "木造",
+        "location": "埼玉県久喜市久喜東6",
+        "price": 370,
+        "yield_surface": 20.43,
+        "yield_real": 15.3,
+        "age": 39,
+        "station_min": 14,
+        "area": 58.5,
+        "structure": "RC",
         "risk": "中低",
-        "area_eval": "主力(大阪)",
-        "reason": "主力エリア / 利回り13.86% / 駅9分 / 450万",
+        "area_eval": "主力(埼玉)",
+        "reason": "主力エリア / 利回り20.43% / 370万",
         "priority": "A(今週)",
         "score": 6,
         "site": "楽待",
-        "url": "https://www.rakumachi.jp/syuuekibukken/kansai/osaka/dim1004/3829882/show.html"
+        "url": "https://www.rakumachi.jp/syuuekibukken/kanto/saitama/dim2001/3831315/show.html"
       },
       {
         "name": "",
-        "location": "福岡市東区マンション",
-        "price": 396,
-        "yield_surface": 10.0,
-        "yield_real": 7.5,
-        "age": 30,
-        "station_min": 6,
-        "area": 20.23,
-        "structure": "",
+        "location": "埼玉県深谷市上野台２３５２",
+        "price": 345,
+        "yield_surface": 22.6,
+        "yield_real": 17.0,
+        "age": 36,
+        "station_min": 17,
+        "area": 55.56,
+        "structure": "SRC",
         "risk": "中低",
-        "area_eval": "主力(福岡)",
-        "reason": "主力エリア / 利回り10.0% / 駅6分 / 396万",
+        "area_eval": "主力(埼玉)",
+        "reason": "主力エリア / 利回り22.6% / 345万",
         "priority": "A(今週)",
         "score": 6,
-        "site": "健美家",
-        "url": ""
+        "site": "楽待",
+        "url": "https://www.rakumachi.jp/syuuekibukken/kanto/saitama/dim2001/3831296/show.html"
       },
       {
         "name": "",
-        "location": "福岡市南区 区分マンション",
-        "price": 493,
-        "yield_surface": 9.0,
-        "yield_real": 6.8,
-        "age": 31,
-        "station_min": 7,
-        "area": 17.85,
-        "structure": "",
+        "location": "神奈川県横浜市中区松影町３−１０−１６",
+        "price": 390,
+        "yield_surface": 12.92,
+        "yield_real": 9.7,
+        "age": 41,
+        "station_min": 5,
+        "area": 11.18,
+        "structure": "SRC",
         "risk": "中低",
-        "area_eval": "主力(福岡)",
-        "reason": "主力エリア / 駅7分 / 493万",
+        "area_eval": "主力(神奈川)",
+        "reason": "主力エリア / 利回り12.92% / 駅5分 / 390万",
+        "priority": "A(今週)",
+        "score": 6,
+        "site": "楽待",
+        "url": "https://www.rakumachi.jp/syuuekibukken/kanto/kanagawa/dim2001/3831292/show.html"
+      },
+      {
+        "name": "",
+        "location": "東京都八王子市子安町2",
+        "price": 470,
+        "yield_surface": 10.21,
+        "yield_real": 7.7,
+        "age": 40,
+        "station_min": 8,
+        "area": 16.19,
+        "structure": "RC",
+        "risk": "中低",
+        "area_eval": "準主力(京都)",
+        "reason": "準主力エリア / 利回り10.21% / 駅8分 / 470万",
         "priority": "A(今週)",
         "score": 5,
+        "site": "楽待",
+        "url": "https://www.rakumachi.jp/syuuekibukken/kanto/tokyo/dim2001/3831314/show.html"
+      },
+      {
+        "name": "",
+        "location": "神奈川県相模原市南区相武台2",
+        "price": 250,
+        "yield_surface": 12.0,
+        "yield_real": 9.0,
+        "age": 36,
+        "station_min": 11,
+        "area": 14.42,
+        "structure": "RC",
+        "risk": "中低",
+        "area_eval": "主力(神奈川)",
+        "reason": "主力エリア / 利回り12.0% / 250万",
+        "priority": "A(今週)",
+        "score": 5,
+        "site": "楽待",
+        "url": "https://www.rakumachi.jp/syuuekibukken/kanto/kanagawa/dim2001/3831310/show.html"
+      },
+      {
+        "name": "",
+        "location": "神奈川県横浜市港北区綱島東６−９−７",
+        "price": 450,
+        "yield_surface": 12.0,
+        "yield_real": 9.0,
+        "age": 40,
+        "station_min": 13,
+        "area": 17.52,
+        "structure": "RC",
+        "risk": "中低",
+        "area_eval": "主力(神奈川)",
+        "reason": "主力エリア / 利回り12.0% / 450万",
+        "priority": "A(今週)",
+        "score": 5,
+        "site": "楽待",
+        "url": "https://www.rakumachi.jp/syuuekibukken/kanto/kanagawa/dim2001/3831293/show.html"
+      },
+      {
+        "name": "",
+        "location": "北海道札幌市北区新琴似町1154-32・1154-33",
+        "price": 200,
+        "yield_surface": null,
+        "yield_real": null,
+        "age": null,
+        "station_min": 6,
+        "area": 350.0,
+        "structure": "",
+        "risk": "中",
+        "area_eval": "準主力(北海道)",
+        "reason": "準主力エリア / 駅6分 / 200万",
+        "priority": "B(今月)",
+        "score": 4,
         "site": "健美家",
         "url": ""
       },
       {
         "name": "",
-        "location": "三重県多気郡多気町西山572",
-        "price": 170,
-        "yield_surface": 30.35,
-        "yield_real": 22.8,
-        "age": 57,
-        "station_min": 32,
-        "area": 129.75,
-        "structure": "木造",
+        "location": "茨城県取手市小文間",
+        "price": 480,
+        "yield_surface": null,
+        "yield_real": null,
+        "age": null,
+        "station_min": 72,
+        "area": 157.97,
+        "structure": "",
         "risk": "中",
-        "area_eval": "条件付き(三重)",
-        "reason": "利回り30.35% / 170万",
+        "area_eval": "準主力(茨城)",
+        "reason": "準主力エリア / 480万",
         "priority": "B(今月)",
         "score": 3,
-        "site": "楽待",
-        "url": "https://www.rakumachi.jp/syuuekibukken/tokai/mie/dim1004/3829876/show.html"
+        "site": "健美家",
+        "url": ""
+      },
+      {
+        "name": "",
+        "location": "茨城県つくば市自由ケ丘",
+        "price": 88,
+        "yield_surface": null,
+        "yield_real": null,
+        "age": null,
+        "station_min": 94,
+        "area": 400.4,
+        "structure": "",
+        "risk": "中",
+        "area_eval": "準主力(茨城)",
+        "reason": "準主力エリア / 88万",
+        "priority": "B(今月)",
+        "score": 3,
+        "site": "健美家",
+        "url": ""
+      },
+      {
+        "name": "",
+        "location": "茨城県稲敷市蒲ケ山",
+        "price": 50,
+        "yield_surface": null,
+        "yield_real": null,
+        "age": null,
+        "station_min": 225,
+        "area": 141.0,
+        "structure": "",
+        "risk": "中",
+        "area_eval": "準主力(茨城)",
+        "reason": "準主力エリア / 50万",
+        "priority": "B(今月)",
+        "score": 3,
+        "site": "健美家",
+        "url": ""
       }
     ],
-    "total_collected": 4
+    "total_collected": 10
   },
   "ses": {
     "items": [],
     "total_collected": 0
   },
   "trend": [
-    {
-      "date": "2026-12-01",
-      "realestate_count": 8,
-      "ses_count": 0
-    },
     {
       "date": "2026-12-02",
       "realestate_count": 11,
@@ -152,6 +255,11 @@
       "date": "2026-12-14",
       "realestate_count": 4,
       "ses_count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "realestate_count": 10,
+      "ses_count": 0
     }
   ],
   "form_stats": {
@@ -163,10 +271,6 @@
         "prev_month": 0,
         "diff": 0,
         "last_30days": [
-          {
-            "date": "2026-11-15",
-            "count": 0
-          },
           {
             "date": "2026-11-16",
             "count": 0
@@ -281,6 +385,10 @@
           },
           {
             "date": "2026-12-14",
+            "count": 0
+          },
+          {
+            "date": "2026-12-15",
             "count": 0
           }
         ],
@@ -304,10 +412,6 @@
         "diff": 0,
         "last_30days": [
           {
-            "date": "2026-11-15",
-            "count": 0
-          },
-          {
             "date": "2026-11-16",
             "count": 0
           },
@@ -421,6 +525,10 @@
           },
           {
             "date": "2026-12-14",
+            "count": 0
+          },
+          {
+            "date": "2026-12-15",
             "count": 0
           }
         ],
@@ -464,6 +572,7 @@
         "prev_month": 1,
         "diff": -1,
         "last_30days": {
+          "2026-12-15": 0,
           "2026-12-14": 0,
           "2026-12-13": 0,
           "2026-12-12": 0,
@@ -492,8 +601,7 @@
           "2026-11-19": 0,
           "2026-11-18": 0,
           "2026-11-17": 0,
-          "2026-11-16": 0,
-          "2026-11-15": 0
+          "2026-11-16": 0
         },
         "by_route": {
           "sell.html": 2,
