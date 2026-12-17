@@ -1,61 +1,25 @@
 {
-  "generated_at": "2026-12-16T09:00:30",
-  "data_date": "2026-12-16",
+  "generated_at": "2026-12-17T09:00:30",
+  "data_date": "2026-12-17",
   "realestate": {
     "items": [
       {
         "name": "",
-        "location": "東京都青梅市西分町1",
-        "price": 340,
-        "yield_surface": 18.0,
-        "yield_real": 13.5,
-        "age": 36,
-        "station_min": 8,
-        "area": 18.0,
-        "structure": "RC",
-        "risk": "中低",
-        "area_eval": "準主力(京都)",
-        "reason": "準主力エリア / 利回り18.0% / 駅8分 / 340万",
-        "priority": "A(今週)",
-        "score": 6,
-        "site": "楽待",
-        "url": "https://www.rakumachi.jp/syuuekibukken/kanto/tokyo/dim2001/3832407/show.html"
-      },
-      {
-        "name": "",
-        "location": "千葉線「検見川」駅まで徒歩8分\n...",
-        "price": 430,
-        "yield_surface": 11.16,
+        "location": "埼玉県坂戸市日の出町11",
+        "price": 288,
+        "yield_surface": 11.25,
         "yield_real": 8.4,
-        "age": 36,
-        "station_min": 8,
-        "area": 24.0,
-        "structure": "RC",
-        "risk": "中低",
-        "area_eval": "主力(千葉)",
-        "reason": "主力エリア / 利回り11.16% / 駅8分 / 430万",
-        "priority": "A(今週)",
-        "score": 6,
-        "site": "楽待",
-        "url": "https://www.rakumachi.jp/syuuekibukken/kanto/chiba/dim2001/3832406/show.html"
-      },
-      {
-        "name": "",
-        "location": "神奈川県横浜市西区霞ヶ丘41",
-        "price": 498,
-        "yield_surface": 10.86,
-        "yield_real": 8.1,
         "age": 39,
-        "station_min": 9,
-        "area": 16.24,
-        "structure": "RC",
+        "station_min": 6,
+        "area": 17.98,
+        "structure": "SRC",
         "risk": "中低",
-        "area_eval": "主力(神奈川)",
-        "reason": "主力エリア / 利回り10.86% / 駅9分 / 498万",
+        "area_eval": "主力(埼玉)",
+        "reason": "主力エリア / 利回り11.25% / 駅6分 / 288万",
         "priority": "A(今週)",
         "score": 6,
         "site": "楽待",
-        "url": "https://www.rakumachi.jp/syuuekibukken/kanto/kanagawa/dim2001/3832405/show.html"
+        "url": "https://www.rakumachi.jp/syuuekibukken/kanto/saitama/dim2001/3833499/show.html"
       },
       {
         "name": "",
@@ -77,39 +41,75 @@
       },
       {
         "name": "",
-        "location": "静岡県御殿場市中山９２２−３５",
-        "price": 50,
-        "yield_surface": 60.0,
-        "yield_real": 45.0,
-        "age": null,
-        "station_min": 15,
-        "area": 229.0,
-        "structure": "",
+        "location": "東京都福生市福生665",
+        "price": 410,
+        "yield_surface": 11.7,
+        "yield_real": 8.8,
+        "age": 49,
+        "station_min": 5,
+        "area": 29.0,
+        "structure": "RC",
         "risk": "中低",
-        "area_eval": "準主力(静岡)",
-        "reason": "準主力エリア / 利回り60.0% / 50万",
+        "area_eval": "準主力(京都)",
+        "reason": "準主力エリア / 利回り11.7% / 駅5分 / 410万",
         "priority": "A(今週)",
         "score": 5,
         "site": "楽待",
-        "url": "https://www.rakumachi.jp/syuuekibukken/tokai/shizuoka/dim3001/3832387/show.html"
+        "url": "https://www.rakumachi.jp/syuuekibukken/kanto/tokyo/dim2001/3833497/show.html"
       },
       {
         "name": "",
-        "location": "東京都八王子市元横山2",
-        "price": 350,
-        "yield_surface": 13.0,
-        "yield_real": 9.8,
-        "age": 43,
-        "station_min": 11,
-        "area": 14.03,
+        "location": "埼玉県川越市新宿町2",
+        "price": 480,
+        "yield_surface": 10.5,
+        "yield_real": 7.9,
+        "age": 38,
+        "station_min": 13,
+        "area": 18.26,
+        "structure": "RC",
+        "risk": "中低",
+        "area_eval": "主力(埼玉)",
+        "reason": "主力エリア / 利回り10.5% / 480万",
+        "priority": "A(今週)",
+        "score": 5,
+        "site": "楽待",
+        "url": "https://www.rakumachi.jp/syuuekibukken/kanto/saitama/dim2001/3833496/show.html"
+      },
+      {
+        "name": "",
+        "location": "神奈川県厚木市岡田1",
+        "price": 300,
+        "yield_surface": 8.48,
+        "yield_real": 6.4,
+        "age": 37,
+        "station_min": 13,
+        "area": 16.78,
         "structure": "RC",
         "risk": "中",
-        "area_eval": "準主力(京都)",
-        "reason": "準主力エリア / 利回り13.0% / 350万",
+        "area_eval": "主力(神奈川)",
+        "reason": "主力エリア / 300万",
         "priority": "B(今月)",
         "score": 4,
         "site": "楽待",
-        "url": "https://www.rakumachi.jp/syuuekibukken/kanto/tokyo/dim2001/3832390/show.html"
+        "url": "https://www.rakumachi.jp/syuuekibukken/kanto/kanagawa/dim2001/3833498/show.html"
+      },
+      {
+        "name": "",
+        "location": "和歌山県和歌山市和歌浦東2丁目573番4",
+        "price": 380,
+        "yield_surface": 23.68,
+        "yield_real": 17.8,
+        "age": 62,
+        "station_min": 22,
+        "area": 78.43,
+        "structure": "",
+        "risk": "中",
+        "area_eval": "条件付き(和歌山)",
+        "reason": "利回り23.68% / 380万",
+        "priority": "B(今月)",
+        "score": 3,
+        "site": "健美家",
+        "url": ""
       }
     ],
     "total_collected": 6
@@ -119,11 +119,6 @@
     "total_collected": 0
   },
   "trend": [
-    {
-      "date": "2026-12-03",
-      "realestate_count": 2,
-      "ses_count": 0
-    },
     {
       "date": "2026-12-04",
       "realestate_count": 6,
@@ -188,6 +183,11 @@
       "date": "2026-12-16",
       "realestate_count": 7,
       "ses_count": 0
+    },
+    {
+      "date": "2026-12-17",
+      "realestate_count": 6,
+      "ses_count": 0
     }
   ],
   "form_stats": {
@@ -199,10 +199,6 @@
         "prev_month": 0,
         "diff": 0,
         "last_30days": [
-          {
-            "date": "2026-11-17",
-            "count": 0
-          },
           {
             "date": "2026-11-18",
             "count": 0
@@ -317,6 +313,10 @@
           },
           {
             "date": "2026-12-16",
+            "count": 0
+          },
+          {
+            "date": "2026-12-17",
             "count": 0
           }
         ],
@@ -340,10 +340,6 @@
         "diff": 0,
         "last_30days": [
           {
-            "date": "2026-11-17",
-            "count": 0
-          },
-          {
             "date": "2026-11-18",
             "count": 0
           },
@@ -457,6 +453,10 @@
           },
           {
             "date": "2026-12-16",
+            "count": 0
+          },
+          {
+            "date": "2026-12-17",
             "count": 0
           }
         ],
@@ -500,6 +500,7 @@
         "prev_month": 1,
         "diff": -1,
         "last_30days": {
+          "2026-12-17": 0,
           "2026-12-16": 0,
           "2026-12-15": 0,
           "2026-12-14": 0,
@@ -528,8 +529,7 @@
           "2026-11-21": 0,
           "2026-11-20": 0,
           "2026-11-19": 0,
-          "2026-11-18": 0,
-          "2026-11-17": 0
+          "2026-11-18": 0
         },
         "by_route": {
           "sell.html": 2,
