@@ -1,129 +1,106 @@
 {
-  "generated_at": "2026-12-17T09:00:30",
-  "data_date": "2026-12-17",
+  "generated_at": "2026-12-18T09:00:29",
+  "data_date": "2026-12-18",
   "realestate": {
     "items": [
       {
         "name": "",
-        "location": "埼玉県坂戸市日の出町11",
-        "price": 288,
-        "yield_surface": 11.25,
-        "yield_real": 8.4,
-        "age": 39,
-        "station_min": 6,
-        "area": 17.98,
-        "structure": "SRC",
+        "location": "神奈川県大和市深見西1",
+        "price": 330,
+        "yield_surface": 13.81,
+        "yield_real": 10.4,
+        "age": 36,
+        "station_min": 10,
+        "area": 16.43,
+        "structure": "RC",
         "risk": "中低",
-        "area_eval": "主力(埼玉)",
-        "reason": "主力エリア / 利回り11.25% / 駅6分 / 288万",
+        "area_eval": "主力(神奈川)",
+        "reason": "主力エリア / 利回り13.81% / 駅10分 / 330万",
         "priority": "A(今週)",
         "score": 6,
         "site": "楽待",
-        "url": "https://www.rakumachi.jp/syuuekibukken/kanto/saitama/dim2001/3833499/show.html"
+        "url": "https://www.rakumachi.jp/syuuekibukken/kanto/kanagawa/dim2001/3834622/show.html"
       },
       {
         "name": "",
-        "location": "大阪府堺市中区福田307-1　パレス北野田　10階部分",
-        "price": 108,
-        "yield_surface": 11.25,
-        "yield_real": 8.4,
-        "age": 34,
-        "station_min": 20,
-        "area": 69.03,
+        "location": "愛知県名古屋市昭和区川名町４−９３−５",
+        "price": 169,
+        "yield_surface": 13.63,
+        "yield_real": 10.2,
+        "age": 39,
+        "station_min": 9,
+        "area": 17.74,
         "structure": "RC",
         "risk": "中低",
-        "area_eval": "主力(大阪)",
-        "reason": "主力エリア / 利回り11.25% / 108万",
+        "area_eval": "主力(愛知)",
+        "reason": "主力エリア / 利回り13.63% / 駅9分 / 169万",
+        "priority": "A(今週)",
+        "score": 6,
+        "site": "楽待",
+        "url": "https://www.rakumachi.jp/syuuekibukken/tokai/aichi/dim2001/3834601/show.html"
+      },
+      {
+        "name": "",
+        "location": "神奈川県相模原市中央区淵野辺2",
+        "price": 220,
+        "yield_surface": 12.27,
+        "yield_real": 9.2,
+        "age": 37,
+        "station_min": 12,
+        "area": 16.12,
+        "structure": "RC",
+        "risk": "中低",
+        "area_eval": "主力(神奈川)",
+        "reason": "主力エリア / 利回り12.27% / 220万",
         "priority": "A(今週)",
         "score": 5,
         "site": "楽待",
-        "url": ""
+        "url": "https://www.rakumachi.jp/syuuekibukken/kanto/kanagawa/dim2001/3834623/show.html"
       },
       {
         "name": "",
-        "location": "東京都福生市福生665",
-        "price": 410,
-        "yield_surface": 11.7,
-        "yield_real": 8.8,
-        "age": 49,
-        "station_min": 5,
-        "area": 29.0,
-        "structure": "RC",
+        "location": "東京都八王子市日吉町１４−７",
+        "price": 290,
+        "yield_surface": 10.34,
+        "yield_real": 7.8,
+        "age": 38,
+        "station_min": 10,
+        "area": 14.99,
+        "structure": "SRC",
         "risk": "中低",
         "area_eval": "準主力(京都)",
-        "reason": "準主力エリア / 利回り11.7% / 駅5分 / 410万",
+        "reason": "準主力エリア / 利回り10.34% / 駅10分 / 290万",
         "priority": "A(今週)",
         "score": 5,
         "site": "楽待",
-        "url": "https://www.rakumachi.jp/syuuekibukken/kanto/tokyo/dim2001/3833497/show.html"
+        "url": "https://www.rakumachi.jp/syuuekibukken/kanto/tokyo/dim2001/3834599/show.html"
       },
       {
         "name": "",
-        "location": "埼玉県川越市新宿町2",
-        "price": 480,
-        "yield_surface": 10.5,
-        "yield_real": 7.9,
-        "age": 38,
+        "location": "東京都八王子市子本町9",
+        "price": 398,
+        "yield_surface": 12.06,
+        "yield_real": 9.0,
+        "age": 36,
         "station_min": 13,
-        "area": 18.26,
-        "structure": "RC",
-        "risk": "中低",
-        "area_eval": "主力(埼玉)",
-        "reason": "主力エリア / 利回り10.5% / 480万",
-        "priority": "A(今週)",
-        "score": 5,
-        "site": "楽待",
-        "url": "https://www.rakumachi.jp/syuuekibukken/kanto/saitama/dim2001/3833496/show.html"
-      },
-      {
-        "name": "",
-        "location": "神奈川県厚木市岡田1",
-        "price": 300,
-        "yield_surface": 8.48,
-        "yield_real": 6.4,
-        "age": 37,
-        "station_min": 13,
-        "area": 16.78,
+        "area": 19.25,
         "structure": "RC",
         "risk": "中",
-        "area_eval": "主力(神奈川)",
-        "reason": "主力エリア / 300万",
+        "area_eval": "準主力(京都)",
+        "reason": "準主力エリア / 利回り12.06% / 398万",
         "priority": "B(今月)",
         "score": 4,
         "site": "楽待",
-        "url": "https://www.rakumachi.jp/syuuekibukken/kanto/kanagawa/dim2001/3833498/show.html"
-      },
-      {
-        "name": "",
-        "location": "和歌山県和歌山市和歌浦東2丁目573番4",
-        "price": 380,
-        "yield_surface": 23.68,
-        "yield_real": 17.8,
-        "age": 62,
-        "station_min": 22,
-        "area": 78.43,
-        "structure": "",
-        "risk": "中",
-        "area_eval": "条件付き(和歌山)",
-        "reason": "利回り23.68% / 380万",
-        "priority": "B(今月)",
-        "score": 3,
-        "site": "健美家",
-        "url": ""
+        "url": "https://www.rakumachi.jp/syuuekibukken/kanto/tokyo/dim2001/3834621/show.html"
       }
     ],
-    "total_collected": 6
+    "total_collected": 5
   },
   "ses": {
     "items": [],
     "total_collected": 0
   },
   "trend": [
-    {
-      "date": "2026-12-04",
-      "realestate_count": 6,
-      "ses_count": 0
-    },
     {
       "date": "2026-12-05",
       "realestate_count": 3,
@@ -188,6 +165,11 @@
       "date": "2026-12-17",
       "realestate_count": 6,
       "ses_count": 0
+    },
+    {
+      "date": "2026-12-18",
+      "realestate_count": 5,
+      "ses_count": 0
     }
   ],
   "form_stats": {
@@ -199,10 +181,6 @@
         "prev_month": 0,
         "diff": 0,
         "last_30days": [
-          {
-            "date": "2026-11-18",
-            "count": 0
-          },
           {
             "date": "2026-11-19",
             "count": 0
@@ -317,6 +295,10 @@
           },
           {
             "date": "2026-12-17",
+            "count": 0
+          },
+          {
+            "date": "2026-12-18",
             "count": 0
           }
         ],
@@ -340,10 +322,6 @@
         "diff": 0,
         "last_30days": [
           {
-            "date": "2026-11-18",
-            "count": 0
-          },
-          {
             "date": "2026-11-19",
             "count": 0
           },
@@ -457,6 +435,10 @@
           },
           {
             "date": "2026-12-17",
+            "count": 0
+          },
+          {
+            "date": "2026-12-18",
             "count": 0
           }
         ],
@@ -495,55 +477,14 @@
     "sell": {
       "label": "売却査定",
       "stats": {
-        "total": 3,
+        "total": 0,
         "this_month": 0,
-        "prev_month": 1,
-        "diff": -1,
-        "last_30days": {
-          "2026-12-17": 0,
-          "2026-12-16": 0,
-          "2026-12-15": 0,
-          "2026-12-14": 0,
-          "2026-12-13": 0,
-          "2026-12-12": 0,
-          "2026-12-11": 0,
-          "2026-12-10": 0,
-          "2026-12-09": 0,
-          "2026-12-08": 0,
-          "2026-12-07": 0,
-          "2026-12-06": 0,
-          "2026-12-05": 0,
-          "2026-12-04": 0,
-          "2026-12-03": 0,
-          "2026-12-02": 0,
-          "2026-12-01": 0,
-          "2026-11-30": 0,
-          "2026-11-29": 0,
-          "2026-11-28": 0,
-          "2026-11-27": 0,
-          "2026-11-26": 0,
-          "2026-11-25": 0,
-          "2026-11-24": 0,
-          "2026-11-23": 0,
-          "2026-11-22": 0,
-          "2026-11-21": 0,
-          "2026-11-20": 0,
-          "2026-11-19": 0,
-          "2026-11-18": 0
-        },
-        "by_route": {
-          "sell.html": 2,
-          "contact.html": 1
-        },
-        "by_status": {
-          "査定依頼": 3
-        },
-        "by_assignee": {
-          "未割当": 3
-        },
-        "month_revenue": 0,
-        "month_deal_count": 0
-      }
+        "prev_month": 0,
+        "diff": 0,
+        "last_30days": [],
+        "by_route": {}
+      },
+      "error": "The read operation timed out"
     }
   }
 }
