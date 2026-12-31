@@ -1,57 +1,39 @@
 {
-  "generated_at": "2026-12-30T09:00:25",
-  "data_date": "2026-12-30",
+  "generated_at": "2026-12-31T09:00:27",
+  "data_date": "2026-12-31",
   "realestate": {
     "items": [
       {
         "name": "",
-        "location": "兵庫区 490万円 10.53％ 区分マンション",
-        "price": 490,
-        "yield_surface": 10.53,
-        "yield_real": 7.9,
-        "age": 36,
-        "station_min": 10,
-        "area": 18.48,
+        "location": "愛知県名古屋市南区駈上１丁目",
+        "price": 500,
+        "yield_surface": 80.0,
+        "yield_real": 60.0,
+        "age": null,
+        "station_min": 3,
+        "area": 181.81,
         "structure": "",
-        "risk": "中低",
-        "area_eval": "準主力(兵庫)",
-        "reason": "準主力エリア / 利回り10.53% / 駅10分 / 490万",
-        "priority": "A(今週)",
-        "score": 5,
-        "site": "健美家",
-        "url": ""
+        "risk": "低",
+        "area_eval": "主力(愛知)",
+        "reason": "主力エリア / 利回り80.0% / 駅3分 / 500万",
+        "priority": "S(即日)",
+        "score": 7,
+        "site": "楽待",
+        "url": "https://www.rakumachi.jp/syuuekibukken/tokai/aichi/dim3001/3846414/show.html"
       },
       {
         "name": "",
-        "location": "埼玉県志木市上宗岡1丁目4-3",
-        "price": 430,
+        "location": "茨城県水戸市石川4丁目",
+        "price": 400,
         "yield_surface": null,
         "yield_real": null,
-        "age": 52,
-        "station_min": 1,
-        "area": 68.25,
-        "structure": "",
-        "risk": "中低",
-        "area_eval": "主力(埼玉)",
-        "reason": "主力エリア / 駅1分 / 430万",
-        "priority": "A(今週)",
-        "score": 5,
-        "site": "健美家",
-        "url": ""
-      },
-      {
-        "name": "",
-        "location": "茨城県行方市繁昌",
-        "price": 145,
-        "yield_surface": null,
-        "yield_real": null,
-        "age": 53,
-        "station_min": 16,
-        "area": 120.18,
+        "age": 37,
+        "station_min": 23,
+        "area": 49.1,
         "structure": "",
         "risk": "中",
         "area_eval": "準主力(茨城)",
-        "reason": "準主力エリア / 145万",
+        "reason": "準主力エリア / 400万",
         "priority": "B(今月)",
         "score": 3,
         "site": "健美家",
@@ -59,17 +41,17 @@
       },
       {
         "name": "",
-        "location": "茨城県牛久市岡見町",
-        "price": 480,
+        "location": "茨城県つくば市上大島",
+        "price": 395,
         "yield_surface": null,
         "yield_real": null,
-        "age": 36,
-        "station_min": 40,
-        "area": 125.86,
+        "age": null,
+        "station_min": 99,
+        "area": 433.45,
         "structure": "",
         "risk": "中",
         "area_eval": "準主力(茨城)",
-        "reason": "準主力エリア / 480万",
+        "reason": "準主力エリア / 395万",
         "priority": "B(今月)",
         "score": 3,
         "site": "健美家",
@@ -77,53 +59,30 @@
       },
       {
         "name": "",
-        "location": "茨城県 298万円 戸建賃貸",
-        "price": 298,
+        "location": "茨城県つくば市要元猿壁",
+        "price": 83,
         "yield_surface": null,
         "yield_real": null,
-        "age": 51,
-        "station_min": 139,
-        "area": 59.04,
+        "age": null,
+        "station_min": 20,
+        "area": 137.0,
         "structure": "",
         "risk": "中",
         "area_eval": "準主力(茨城)",
-        "reason": "準主力エリア / 298万",
-        "priority": "B(今月)",
-        "score": 3,
-        "site": "健美家",
-        "url": ""
-      },
-      {
-        "name": "",
-        "location": "茨城県鉾田市青山",
-        "price": 248,
-        "yield_surface": null,
-        "yield_real": null,
-        "age": 34,
-        "station_min": 65,
-        "area": 45.57,
-        "structure": "",
-        "risk": "中",
-        "area_eval": "準主力(茨城)",
-        "reason": "準主力エリア / 248万",
+        "reason": "準主力エリア / 83万",
         "priority": "B(今月)",
         "score": 3,
         "site": "健美家",
         "url": ""
       }
     ],
-    "total_collected": 6
+    "total_collected": 4
   },
   "ses": {
     "items": [],
     "total_collected": 0
   },
   "trend": [
-    {
-      "date": "2026-12-17",
-      "realestate_count": 6,
-      "ses_count": 0
-    },
     {
       "date": "2026-12-18",
       "realestate_count": 5,
@@ -188,6 +147,11 @@
       "date": "2026-12-30",
       "realestate_count": 6,
       "ses_count": 0
+    },
+    {
+      "date": "2026-12-31",
+      "realestate_count": 4,
+      "ses_count": 0
     }
   ],
   "form_stats": {
@@ -199,10 +163,6 @@
         "prev_month": 0,
         "diff": 0,
         "last_30days": [
-          {
-            "date": "2026-12-01",
-            "count": 0
-          },
           {
             "date": "2026-12-02",
             "count": 0
@@ -317,6 +277,10 @@
           },
           {
             "date": "2026-12-30",
+            "count": 0
+          },
+          {
+            "date": "2026-12-31",
             "count": 0
           }
         ],
@@ -340,10 +304,6 @@
         "diff": 0,
         "last_30days": [
           {
-            "date": "2026-12-01",
-            "count": 0
-          },
-          {
             "date": "2026-12-02",
             "count": 0
           },
@@ -457,6 +417,10 @@
           },
           {
             "date": "2026-12-30",
+            "count": 0
+          },
+          {
+            "date": "2026-12-31",
             "count": 0
           }
         ],
@@ -500,6 +464,7 @@
         "prev_month": 1,
         "diff": -1,
         "last_30days": {
+          "2026-12-31": 0,
           "2026-12-30": 0,
           "2026-12-29": 0,
           "2026-12-28": 0,
@@ -528,8 +493,7 @@
           "2026-12-05": 0,
           "2026-12-04": 0,
           "2026-12-03": 0,
-          "2026-12-02": 0,
-          "2026-12-01": 0
+          "2026-12-02": 0
         },
         "by_route": {
           "sell.html": 2,
