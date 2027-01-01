@@ -1,93 +1,52 @@
 {
-  "generated_at": "2026-12-31T09:00:27",
-  "data_date": "2026-12-31",
+  "generated_at": "2027-01-01T09:00:24",
+  "data_date": "2027-01-01",
   "realestate": {
     "items": [
       {
         "name": "",
-        "location": "愛知県名古屋市南区駈上１丁目",
-        "price": 500,
-        "yield_surface": 80.0,
-        "yield_real": 60.0,
-        "age": null,
-        "station_min": 3,
-        "area": 181.81,
+        "location": "静岡市清水区 360万円 20.00% 戸建賃貸",
+        "price": 360,
+        "yield_surface": 20.0,
+        "yield_real": 15.0,
+        "age": 54,
+        "station_min": 1,
+        "area": 101.41,
         "structure": "",
-        "risk": "低",
-        "area_eval": "主力(愛知)",
-        "reason": "主力エリア / 利回り80.0% / 駅3分 / 500万",
-        "priority": "S(即日)",
-        "score": 7,
-        "site": "楽待",
-        "url": "https://www.rakumachi.jp/syuuekibukken/tokai/aichi/dim3001/3846414/show.html"
+        "risk": "中低",
+        "area_eval": "準主力(静岡)",
+        "reason": "準主力エリア / 利回り20.0% / 駅1分 / 360万",
+        "priority": "A(今週)",
+        "score": 6,
+        "site": "健美家",
+        "url": ""
       },
       {
         "name": "",
-        "location": "茨城県水戸市石川4丁目",
-        "price": 400,
-        "yield_surface": null,
-        "yield_real": null,
-        "age": 37,
+        "location": "群馬県桐生市菱町3丁目",
+        "price": 200,
+        "yield_surface": 18.0,
+        "yield_real": 13.5,
+        "age": 55,
         "station_min": 23,
-        "area": 49.1,
+        "area": 58.3,
         "structure": "",
-        "risk": "中",
-        "area_eval": "準主力(茨城)",
-        "reason": "準主力エリア / 400万",
-        "priority": "B(今月)",
-        "score": 3,
-        "site": "健美家",
-        "url": ""
-      },
-      {
-        "name": "",
-        "location": "茨城県つくば市上大島",
-        "price": 395,
-        "yield_surface": null,
-        "yield_real": null,
-        "age": null,
-        "station_min": 99,
-        "area": 433.45,
-        "structure": "",
-        "risk": "中",
-        "area_eval": "準主力(茨城)",
-        "reason": "準主力エリア / 395万",
-        "priority": "B(今月)",
-        "score": 3,
-        "site": "健美家",
-        "url": ""
-      },
-      {
-        "name": "",
-        "location": "茨城県つくば市要元猿壁",
-        "price": 83,
-        "yield_surface": null,
-        "yield_real": null,
-        "age": null,
-        "station_min": 20,
-        "area": 137.0,
-        "structure": "",
-        "risk": "中",
-        "area_eval": "準主力(茨城)",
-        "reason": "準主力エリア / 83万",
-        "priority": "B(今月)",
-        "score": 3,
+        "risk": "中低",
+        "area_eval": "準主力(群馬)",
+        "reason": "準主力エリア / 利回り18.0% / 200万",
+        "priority": "A(今週)",
+        "score": 5,
         "site": "健美家",
         "url": ""
       }
     ],
-    "total_collected": 4
+    "total_collected": 2
   },
   "ses": {
     "items": [],
     "total_collected": 0
   },
   "trend": [
-    {
-      "date": "2026-12-18",
-      "realestate_count": 5,
-      "ses_count": 0
-    },
     {
       "date": "2026-12-19",
       "realestate_count": 8,
@@ -152,6 +111,11 @@
       "date": "2026-12-31",
       "realestate_count": 4,
       "ses_count": 0
+    },
+    {
+      "date": "2027-01-01",
+      "realestate_count": 2,
+      "ses_count": 0
     }
   ],
   "form_stats": {
@@ -163,10 +127,6 @@
         "prev_month": 0,
         "diff": 0,
         "last_30days": [
-          {
-            "date": "2026-12-02",
-            "count": 0
-          },
           {
             "date": "2026-12-03",
             "count": 0
@@ -281,6 +241,10 @@
           },
           {
             "date": "2026-12-31",
+            "count": 0
+          },
+          {
+            "date": "2027-01-01",
             "count": 0
           }
         ],
@@ -304,10 +268,6 @@
         "diff": 0,
         "last_30days": [
           {
-            "date": "2026-12-02",
-            "count": 0
-          },
-          {
             "date": "2026-12-03",
             "count": 0
           },
@@ -421,6 +381,10 @@
           },
           {
             "date": "2026-12-31",
+            "count": 0
+          },
+          {
+            "date": "2027-01-01",
             "count": 0
           }
         ],
@@ -461,9 +425,10 @@
       "stats": {
         "total": 3,
         "this_month": 0,
-        "prev_month": 1,
-        "diff": -1,
+        "prev_month": 0,
+        "diff": 0,
         "last_30days": {
+          "2027-01-01": 0,
           "2026-12-31": 0,
           "2026-12-30": 0,
           "2026-12-29": 0,
@@ -492,8 +457,7 @@
           "2026-12-06": 0,
           "2026-12-05": 0,
           "2026-12-04": 0,
-          "2026-12-03": 0,
-          "2026-12-02": 0
+          "2026-12-03": 0
         },
         "by_route": {
           "sell.html": 2,
